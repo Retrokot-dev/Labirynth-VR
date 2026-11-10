@@ -4,7 +4,7 @@
 
 *This is a personal portfolio page for a team project. This repository contains no code, only a description of my part of the work. The original repository: [RTU-TVP/Labirynth-VR](https://github.com/RTU-TVP/Labirynth-VR).*
 
-- **Type:** team project, {LAB NAME}
+- **Type:** team project
 - **My role:** VR gameplay developer (player, items, inventory, scene transitions, doors)
 - **Tech stack:** Unity 2022.3.53f1 (the original project's version), C#, XR Interaction Toolkit / XR Hands, DOTween, NavMesh
 - **Platform:** VR
@@ -20,10 +20,10 @@ The player can use several items found in the labyrinth:
 
 ## Screenshots
 
-| ![The last corridor](img/last-corridor.png) | ![The starting room](img/start-room.png) |
+| ![The last corridor](img/last-corridor.jpg) | ![The starting room](img/start-room.jpg) |
 |---|---|
 | The last corridor | The starting room |
-| ![The monster](img/monster.png) | ![Keycard location](img/keycard-room.png) |
+| ![The monster](img/monster.jpg) | ![Keycard location](img/keycard-room.jpg) |
 | The monster | The keycard location |
 
 ## What I worked on
